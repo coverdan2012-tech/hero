@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1, "id": "heroforms", "version": "1.0.0", "name": "Hero Forms",
+  "environment": "*",
+  "entrypoints": { "main": ["ru.heroforms.HeroMod"], "client": ["ru.heroforms.client.HeroClient"] },
+  "mixins": ["heroforms.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
